@@ -1,4 +1,4 @@
-![Deferred logo](./public/deferred.svg)
+<img src="./public/deferred.svg" alt="Deferred logo" width="96">
 
 # Deferred
 
